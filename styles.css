@@ -1,0 +1,318 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: "Sansation", sans-serif;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+}
+
+.body-gradient > div {
+  padding: 0 3rem;
+}
+
+.hero {
+  display: flex;
+  color: #e2f0f9;
+  width: 100%;
+  height: 68vh;
+  margin: 0 0 0 0;
+  background-image: url("./images/stacked-steps-haikei.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.blur-layer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  background-color: rgba(255, 255, 255, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.hero-text {
+  font-size: 2vmax;
+}
+
+.developer {
+  color: #f6ae2d;
+}
+
+.body-gradient {
+  padding: 20vh 0;
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(47, 72, 88, 1) 56%,
+    rgb(27, 41, 51) 85%
+  );
+}
+
+.about-me {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+.origin,
+.tech {
+  background-color: #4f768f;
+  border-radius: 12px;
+  align-self: center;
+  color: #e2f0f9;
+}
+
+.origin {
+  width: 52vw;
+  height: fit-content;
+  padding: 12px 16px;
+
+  box-shadow: 4px 8px 12px #45677c;
+}
+
+.origin > h3 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+}
+
+.origin > p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.tech {
+  background-color: transparent;
+}
+
+.tech-image {
+  padding: 4px;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  filter: drop-shadow(4px 8px 5px #45677c);
+}
+
+.skills {
+  display: flex;
+  gap: 16px;
+  background-color: #4f768f;
+  width: 436px;
+  border-radius: 8px;
+  padding: 4px;
+  margin-top: 12px;
+  box-shadow: 2px 2px 8px #45677c;
+}
+
+svg {
+  cursor: pointer;
+}
+
+.skills > div {
+  border-inline-start: 1px solid rgba(47, 72, 88, 1);
+  padding-inline-start: 0.7rem;
+}
+
+.skills > div:first-child {
+  border-inline-start: none;
+  padding-inline-start: 0;
+}
+
+.tooltip {
+  display: inline-block;
+  position: relative;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  width: 92px;
+  padding: 4px;
+  background-color: #45677c;
+  border-radius: 4px;
+  text-align: center;
+  position: absolute;
+  top: 100%;
+  left: -30%;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.html-icon + span {
+  top: 100%;
+  left: -60%;
+}
+
+.icon:hover + .tooltip-text {
+  opacity: 1;
+  visibility: visible;
+}
+
+.projects {
+  width: 100%;
+  margin: 12rem 0;
+  padding: 0 0rem;
+  color: #e2f0f9;
+}
+
+.projects > h3 {
+  text-align: center;
+  font-size: 2.4vw;
+  margin-bottom: 4rem;
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project-card > img {
+  height: 300px;
+  width: 452px;
+  border: 4px solid #cbd8e0;
+  border-radius: 12px;
+}
+
+.project-card > .link {
+  display: flex;
+  justify-content: center;
+  font-size: 1.4rem;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+h4:hover {
+  color: #f6ae2d;
+}
+
+.project-title {
+  margin-top: 1rem;
+  color: #e2f0f9;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.email,
+.resume {
+  width: 108px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #e2f0f9;
+  background-color: #4f768f;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2f0f9;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.resume:hover,
+.email:hover {
+  transition: all 0.1s ease-out;
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px #45677c;
+}
+
+button:active {
+  background-color: #385668;
+  color: #cbd8e0;
+  transition: all 0s ease-out;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e2f0f9;
+  width: 100%;
+  height: 4rem;
+  margin-top: 2rem;
+  position: absolute;
+  bottom: 0;
+}
+
+@media (max-width: 1024px) {
+  .hero-text {
+    font-size: 3vmax;
+  }
+
+  .about-me {
+    flex-direction: column;
+  }
+
+  .origin,
+  .tech {
+    width: 80%;
+  }
+
+  .origin > h3 {
+    font-size: 28px;
+  }
+
+  .tech-image {
+    display: flex;
+    justify-content: center;
+  }
+
+  .skills {
+    width: 480px;
+    margin: 0 auto;
+  }
+
+  .skills > div {
+    padding-inline-start: 3%;
+  }
+
+  .skills > div:first-child {
+    padding-inline-start: 3%;
+  }
+
+  .skills > div:last-child {
+    padding-inline-start: 3%;
+  }
+
+  .html-icon + span {
+    left: -20%;
+  }
+
+  .projects {
+    margin: 8rem 0;
+  }
+
+  .projects > h3 {
+    font-size: 2rem;
+  }
+
+  .projects-container {
+    flex-direction: column;
+  }
+}
